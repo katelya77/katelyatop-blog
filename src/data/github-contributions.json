@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "login": "katelya77",
   "source": "github-graphql-contributionsCollection",
-  "fetchedAt": "2026-12-01T21:18:26.056Z",
+  "fetchedAt": "2026-12-03T02:29:16.353Z",
   "periods": [
     {
       "id": "rolling",
       "label": "过去一年",
-      "from": "2025-12-02",
-      "to": "2026-12-01",
-      "totalContributions": 3258,
+      "from": "2025-12-04",
+      "to": "2026-12-03",
+      "totalContributions": 3256,
       "activeDays": 252,
       "totals": {
-        "commits": 802,
+        "commits": 805,
         "pullRequests": 99,
         "issues": 2,
         "reviews": 0,
@@ -32,13 +32,13 @@
           },
           {
             "date": "2025-12-02",
-            "count": 0,
-            "level": "0"
+            "count": null,
+            "level": "unknown"
           },
           {
             "date": "2025-12-03",
-            "count": 5,
-            "level": "1"
+            "count": null,
+            "level": "unknown"
           },
           {
             "date": "2025-12-04",
@@ -1956,18 +1956,18 @@
           },
           {
             "date": "2026-12-01",
-            "count": 2,
+            "count": 3,
             "level": "1"
           },
           {
             "date": "2026-12-02",
-            "count": null,
-            "level": "unknown"
+            "count": 2,
+            "level": "1"
           },
           {
             "date": "2026-12-03",
-            "count": null,
-            "level": "unknown"
+            "count": 0,
+            "level": "0"
           },
           {
             "date": "2026-12-04",
@@ -1986,11 +1986,11 @@
       "id": "2026",
       "label": "2026年",
       "from": "2026-01-01",
-      "to": "2026-12-01",
-      "totalContributions": 3141,
-      "activeDays": 233,
+      "to": "2026-12-03",
+      "totalContributions": 3144,
+      "activeDays": 234,
       "totals": {
-        "commits": 725,
+        "commits": 728,
         "pullRequests": 99,
         "issues": 1,
         "reviews": 0,
@@ -3786,18 +3786,18 @@
           },
           {
             "date": "2026-12-01",
-            "count": 2,
+            "count": 3,
             "level": "1"
           },
           {
             "date": "2026-12-02",
-            "count": null,
-            "level": "unknown"
+            "count": 2,
+            "level": "1"
           },
           {
             "date": "2026-12-03",
-            "count": null,
-            "level": "unknown"
+            "count": 0,
+            "level": "0"
           },
           {
             "date": "2026-12-04",
