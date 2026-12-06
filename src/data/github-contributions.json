@@ -2,60 +2,23 @@
   "schemaVersion": 1,
   "login": "katelya77",
   "source": "github-graphql-contributionsCollection",
-  "fetchedAt": "2026-12-05T12:05:43.329Z",
+  "fetchedAt": "2026-12-06T12:02:22.338Z",
   "periods": [
     {
       "id": "rolling",
       "label": "过去一年",
-      "from": "2025-12-06",
-      "to": "2026-12-05",
-      "totalContributions": 3263,
-      "activeDays": 255,
+      "from": "2025-12-07",
+      "to": "2026-12-06",
+      "totalContributions": 3266,
+      "activeDays": 256,
       "totals": {
-        "commits": 812,
+        "commits": 815,
         "pullRequests": 99,
         "issues": 2,
         "reviews": 0,
         "repositories": 7
       },
       "weeks": [
-        [
-          {
-            "date": "2025-11-30",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-01",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-02",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-03",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-04",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-05",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-06",
-            "count": 0,
-            "level": "0"
-          }
-        ],
         [
           {
             "date": "2025-12-07",
@@ -1976,8 +1939,45 @@
           },
           {
             "date": "2026-12-05",
+            "count": 3,
+            "level": "1"
+          }
+        ],
+        [
+          {
+            "date": "2026-12-06",
             "count": 1,
             "level": "1"
+          },
+          {
+            "date": "2026-12-07",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-08",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-09",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-10",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-11",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-12",
+            "count": null,
+            "level": "unknown"
           }
         ]
       ]
@@ -1986,11 +1986,11 @@
       "id": "2026",
       "label": "2026年",
       "from": "2026-01-01",
-      "to": "2026-12-05",
-      "totalContributions": 3151,
-      "activeDays": 237,
+      "to": "2026-12-06",
+      "totalContributions": 3154,
+      "activeDays": 238,
       "totals": {
-        "commits": 735,
+        "commits": 738,
         "pullRequests": 99,
         "issues": 1,
         "reviews": 0,
@@ -2186,7 +2186,7 @@
           {
             "date": "2026-02-01",
             "count": 16,
-            "level": "1"
+            "level": "2"
           },
           {
             "date": "2026-02-02",
@@ -2862,7 +2862,7 @@
           {
             "date": "2026-06-09",
             "count": 16,
-            "level": "1"
+            "level": "2"
           },
           {
             "date": "2026-06-10",
@@ -2926,7 +2926,7 @@
           {
             "date": "2026-06-21",
             "count": 16,
-            "level": "1"
+            "level": "2"
           },
           {
             "date": "2026-06-22",
@@ -3084,7 +3084,7 @@
           {
             "date": "2026-07-21",
             "count": 48,
-            "level": "3"
+            "level": "4"
           },
           {
             "date": "2026-07-22",
@@ -3099,7 +3099,7 @@
           {
             "date": "2026-07-24",
             "count": 49,
-            "level": "3"
+            "level": "4"
           },
           {
             "date": "2026-07-25",
@@ -3264,7 +3264,7 @@
           {
             "date": "2026-08-24",
             "count": 16,
-            "level": "1"
+            "level": "2"
           },
           {
             "date": "2026-08-25",
@@ -3274,7 +3274,7 @@
           {
             "date": "2026-08-26",
             "count": 16,
-            "level": "1"
+            "level": "2"
           },
           {
             "date": "2026-08-27",
@@ -3348,7 +3348,7 @@
           {
             "date": "2026-09-09",
             "count": 16,
-            "level": "1"
+            "level": "2"
           },
           {
             "date": "2026-09-10",
@@ -3437,7 +3437,7 @@
           {
             "date": "2026-09-26",
             "count": 16,
-            "level": "1"
+            "level": "2"
           }
         ],
         [
@@ -3806,8 +3806,45 @@
           },
           {
             "date": "2026-12-05",
+            "count": 3,
+            "level": "1"
+          }
+        ],
+        [
+          {
+            "date": "2026-12-06",
             "count": 1,
             "level": "1"
+          },
+          {
+            "date": "2026-12-07",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-08",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-09",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-10",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-11",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-12",
+            "count": null,
+            "level": "unknown"
           }
         ]
       ]
