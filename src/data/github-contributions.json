@@ -2,60 +2,23 @@
   "schemaVersion": 1,
   "login": "katelya77",
   "source": "github-graphql-contributionsCollection",
-  "fetchedAt": "2026-12-19T09:19:45.912Z",
+  "fetchedAt": "2026-12-20T09:28:53.025Z",
   "periods": [
     {
       "id": "rolling",
       "label": "过去一年",
-      "from": "2025-12-20",
-      "to": "2026-12-19",
-      "totalContributions": 3288,
+      "from": "2025-12-21",
+      "to": "2026-12-20",
+      "totalContributions": 3290,
       "activeDays": 260,
       "totals": {
-        "commits": 828,
+        "commits": 822,
         "pullRequests": 99,
         "issues": 2,
         "reviews": 0,
         "repositories": 6
       },
       "weeks": [
-        [
-          {
-            "date": "2025-12-14",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-15",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-16",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-17",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-18",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-19",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-20",
-            "count": 9,
-            "level": "1"
-          }
-        ],
         [
           {
             "date": "2025-12-21",
@@ -1976,8 +1939,45 @@
           },
           {
             "date": "2026-12-19",
+            "count": 11,
+            "level": "1"
+          }
+        ],
+        [
+          {
+            "date": "2026-12-20",
             "count": 3,
             "level": "1"
+          },
+          {
+            "date": "2026-12-21",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-22",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-23",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-24",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-25",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-26",
+            "count": null,
+            "level": "unknown"
           }
         ]
       ]
@@ -1986,11 +1986,11 @@
       "id": "2026",
       "label": "2026年",
       "from": "2026-01-01",
-      "to": "2026-12-19",
-      "totalContributions": 3234,
-      "activeDays": 251,
+      "to": "2026-12-20",
+      "totalContributions": 3245,
+      "activeDays": 252,
       "totals": {
-        "commits": 780,
+        "commits": 783,
         "pullRequests": 99,
         "issues": 1,
         "reviews": 0,
@@ -3880,8 +3880,45 @@
           },
           {
             "date": "2026-12-19",
+            "count": 11,
+            "level": "1"
+          }
+        ],
+        [
+          {
+            "date": "2026-12-20",
             "count": 3,
             "level": "1"
+          },
+          {
+            "date": "2026-12-21",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-22",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-23",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-24",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-25",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-26",
+            "count": null,
+            "level": "unknown"
           }
         ]
       ]
