@@ -2,60 +2,23 @@
   "schemaVersion": 1,
   "login": "katelya77",
   "source": "github-graphql-contributionsCollection",
-  "fetchedAt": "2026-12-26T10:10:09.462Z",
+  "fetchedAt": "2026-12-27T10:24:38.116Z",
   "periods": [
     {
       "id": "rolling",
       "label": "过去一年",
-      "from": "2025-12-27",
-      "to": "2026-12-26",
-      "totalContributions": 3337,
+      "from": "2025-12-28",
+      "to": "2026-12-27",
+      "totalContributions": 3336,
       "activeDays": 262,
       "totals": {
-        "commits": 830,
+        "commits": 822,
         "pullRequests": 99,
         "issues": 2,
         "reviews": 0,
         "repositories": 6
       },
       "weeks": [
-        [
-          {
-            "date": "2025-12-21",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-22",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-23",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-24",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-25",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-26",
-            "count": null,
-            "level": "unknown"
-          },
-          {
-            "date": "2025-12-27",
-            "count": 11,
-            "level": "1"
-          }
-        ],
         [
           {
             "date": "2025-12-28",
@@ -1976,8 +1939,45 @@
           },
           {
             "date": "2026-12-26",
-            "count": 3,
+            "count": 12,
             "level": "1"
+          }
+        ],
+        [
+          {
+            "date": "2026-12-27",
+            "count": 1,
+            "level": "1"
+          },
+          {
+            "date": "2026-12-28",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-29",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-30",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-31",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2027-01-01",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2027-01-02",
+            "count": null,
+            "level": "unknown"
           }
         ]
       ]
@@ -1986,11 +1986,11 @@
       "id": "2026",
       "label": "2026年",
       "from": "2026-01-01",
-      "to": "2026-12-26",
-      "totalContributions": 3304,
-      "activeDays": 258,
+      "to": "2026-12-27",
+      "totalContributions": 3314,
+      "activeDays": 259,
       "totals": {
-        "commits": 802,
+        "commits": 805,
         "pullRequests": 99,
         "issues": 1,
         "reviews": 0,
@@ -3917,8 +3917,45 @@
           },
           {
             "date": "2026-12-26",
-            "count": 3,
+            "count": 12,
             "level": "1"
+          }
+        ],
+        [
+          {
+            "date": "2026-12-27",
+            "count": 1,
+            "level": "1"
+          },
+          {
+            "date": "2026-12-28",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-29",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-30",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2026-12-31",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2027-01-01",
+            "count": null,
+            "level": "unknown"
+          },
+          {
+            "date": "2027-01-02",
+            "count": null,
+            "level": "unknown"
           }
         ]
       ]
