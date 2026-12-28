@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "login": "katelya77",
   "source": "github-graphql-contributionsCollection",
-  "fetchedAt": "2026-12-27T10:24:38.116Z",
+  "fetchedAt": "2026-12-28T11:41:12.918Z",
   "periods": [
     {
       "id": "rolling",
       "label": "过去一年",
-      "from": "2025-12-28",
-      "to": "2026-12-27",
-      "totalContributions": 3336,
+      "from": "2025-12-29",
+      "to": "2026-12-28",
+      "totalContributions": 3326,
       "activeDays": 262,
       "totals": {
-        "commits": 822,
+        "commits": 808,
         "pullRequests": 99,
         "issues": 2,
         "reviews": 0,
@@ -22,8 +22,8 @@
         [
           {
             "date": "2025-12-28",
-            "count": 17,
-            "level": "2"
+            "count": null,
+            "level": "unknown"
           },
           {
             "date": "2025-12-29",
@@ -1946,13 +1946,13 @@
         [
           {
             "date": "2026-12-27",
-            "count": 1,
+            "count": 3,
             "level": "1"
           },
           {
             "date": "2026-12-28",
-            "count": null,
-            "level": "unknown"
+            "count": 5,
+            "level": "1"
           },
           {
             "date": "2026-12-29",
@@ -1986,11 +1986,11 @@
       "id": "2026",
       "label": "2026年",
       "from": "2026-01-01",
-      "to": "2026-12-27",
-      "totalContributions": 3314,
-      "activeDays": 259,
+      "to": "2026-12-28",
+      "totalContributions": 3321,
+      "activeDays": 260,
       "totals": {
-        "commits": 805,
+        "commits": 808,
         "pullRequests": 99,
         "issues": 1,
         "reviews": 0,
@@ -3924,13 +3924,13 @@
         [
           {
             "date": "2026-12-27",
-            "count": 1,
+            "count": 3,
             "level": "1"
           },
           {
             "date": "2026-12-28",
-            "count": null,
-            "level": "unknown"
+            "count": 5,
+            "level": "1"
           },
           {
             "date": "2026-12-29",
